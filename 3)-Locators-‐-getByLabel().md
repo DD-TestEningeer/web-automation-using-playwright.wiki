@@ -1,5 +1,4 @@
-**comprehensive reference table for `getByLabel(...)` in Playwright**, which is primarily used to locate **form controls** (like `<input>`, `<textarea>`, `<select>`, `<checkbox>`, `<radio>`) **via their associated `<label>` text**.
-
+### Locators ‐ getByLabel()
 
 ---
 
