@@ -1,7 +1,6 @@
 ### Locators ‐ getByAltText()
 
 
-**refined table for `getByAltText(...)`** with **unique element types** and the **Sample Web Element in the 2nd column**:
 
 | # | Sample Web Element                                                                 | Syntax Example                         | Possible Actions                                                                                        |
 | - | ---------------------------------------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------- |
