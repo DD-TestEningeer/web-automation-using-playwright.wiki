@@ -1,4 +1,5 @@
 ### Locators ‐ Xpath Selectors
+
 | #  | Sample Web Element                                                     | Playwright XPath Syntax                                                            | Possible Actions                                                                | Use Case                        |
 | -- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------------------------- |
 | 1  | `<button id="submit-btn">Submit</button>`                              | `page.locator('//button[@id="submit-btn"]')`                                       | `.click()`, `.hover()`, `.isVisible()`, `.focus()`, `.scrollIntoViewIfNeeded()` | Submit a form                   |
