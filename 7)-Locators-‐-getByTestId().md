@@ -1,3 +1,5 @@
+### Locators ‐ getByTestId()
+
 | #  | Sample Web Element                                                                   | Syntax Example                   | Possible Actions                                                                                                                                 |
 | -- | ------------------------------------------------------------------------------------ | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 1  | `<button data-testid="submit-btn">Submit</button>`                                   | `getByTestId('submit-btn')`      | `.click()`, `.hover()`, `.isVisible()`, `.focus()`, `.scrollIntoViewIfNeeded()`, `.getAttribute()`, `.screenshot()`                              |
