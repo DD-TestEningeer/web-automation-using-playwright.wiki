@@ -1,3 +1,5 @@
+### Locators ‐ getByTitle()
+
 | #  | Sample Web Element                                                                   | Syntax Example                 | Possible Actions                                                                                                                                 |
 | -- | ------------------------------------------------------------------------------------ | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 1  | `<button title="Submit Form">Submit</button>`                                        | `getByTitle('Submit Form')`    | `.click()`, `.hover()`, `.isVisible()`, `.focus()`, `.scrollIntoViewIfNeeded()`, `.getAttribute()`, `.screenshot()`                              |
