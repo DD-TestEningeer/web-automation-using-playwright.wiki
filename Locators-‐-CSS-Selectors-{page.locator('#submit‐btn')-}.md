@@ -1,3 +1,5 @@
+### CSS Selectors {page.locator('#submit‐btn') }
+
 | #  | Sample Web Element                                                     | Playwright Page Syntax                                 | Possible Actions                                                                | Use Case                              |
 | -- | ---------------------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------------------------- | ------------------------------------- |
 | 1  | `<button id="submit-btn">Submit</button>`                              | `page.locator('#submit-btn')`                          | `.click()`, `.hover()`, `.isVisible()`, `.focus()`, `.scrollIntoViewIfNeeded()` | Submit a form                         |
